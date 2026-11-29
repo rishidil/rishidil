@@ -37,7 +37,7 @@ Nutrition tracking for Northeastern dining halls with 100+ daily active users. R
 
 ## 📊 GitHub stats
 
-![Rishi's GitHub stats](https://github-readme-stats.vercel.app/api?username=rishidil&show_icons=true&hide_border=true)
+
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rishidil&layout=compact&hide_border=true)
 
 ## 🏏 Outside of code
